@@ -1,3 +1,3 @@
-# Emotion Detection Project (Final Project - AI Applications with Python and Flask)
+# Emotion Detection Web Application
 
-A web-based emotion detection application built with Python, Flask, and IBM Watson NLP library.
+A web application built with Flask and Watson NLP to detect emotions (`anger`, `disgust`, `fear`, `joy`, `sadness`) from user-provided text and identify the dominant emotion.
